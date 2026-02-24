@@ -1,4 +1,4 @@
-# Custom sidebar
+# Documentation
 
 [Forcing Wait Mode](https://github.com/jmcx532/FFX-2-TurnBased/wiki/Forcing-Wait-Mode)
 
